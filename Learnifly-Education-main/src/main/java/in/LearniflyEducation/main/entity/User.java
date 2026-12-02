@@ -17,7 +17,7 @@ public class User {
 	@Pattern(regexp = "^[a-zA-Z0-9._%+]+@[a-zA-Z0-9.-]+.[a-zA-Z]{2,}$",message = "Invalid email of a user.")
 	private String email;
 	@Column
-	@Pattern(regexp = "^[a-z,A-Z ]{5,25}$",message = "Invalid name of a user.")
+	@Pattern(regexp = "^[a-z,A-Z ]{3,25}$",message = "Invalid name of a user.")
 	private String name;
 	@Column
 	@Pattern(regexp = "^[0-9]{10}$",message = "Invalid phone number of a user.")
